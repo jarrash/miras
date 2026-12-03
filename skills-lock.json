@@ -7,6 +7,13 @@
       "source": "browser-use/browser-use",
       "sourceType": "github"
     },
+    "excalidraw-diagram": {
+      "commit": "8646fcc9f74f38539c6cdb4c969723336a96ddcd",
+      "computedHash": "5ef0cd32fcb8f0ea8a65a7c48fc4cfd29047db2475caa0c4241d0f22f0f20ecc",
+      "skillPath": "SKILL.md",
+      "source": "coleam00/excalidraw-diagram-skill",
+      "sourceType": "github"
+    },
     "mysql": {
       "commit": "f6ed002d03084cb39c01d1d58904d47a36f5322a",
       "computedHash": "4e83e190ae1dfc5ffde49f1a4154effa7477f21180e15cdd0030aa7b664bc8ab",
